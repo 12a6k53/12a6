@@ -26,4 +26,4 @@
 
 - Font được tải từ Google Fonts (giấy phép SIL Open Font License) và lưu cục bộ để trang chạy được khi không có mạng.
 - Dữ liệu bài làm (điểm cao nhất, câu sai, thẻ đã thuộc, theme, âm thanh) được lưu trong `localStorage` của trình duyệt; xoá dữ liệu trang web để đặt lại.
-- Câu hỏi và lời giải thuộc bản quyền của MS NGỌC SOFIA / HOCMAI như ghi ở chân trang gốc.
+
