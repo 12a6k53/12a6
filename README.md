@@ -13,9 +13,6 @@
 │  ├─ data.js            # EXAM_DATA (Đề 01, Đề 02), VOCAB, GRAMMAR, lời động viên, đường dẫn ảnh
 │  ├─ app.js             # làm bài, chấm điểm, flashcard, sổ tay lỗi sai, âm thanh, hiệu ứng, điều hướng
 │  └─ antigravity.js     # gõ tiêu đề + con trỏ cầu vồng, hạt bay, cuộn tới phòng thi, header khi cuộn
-├─ assets/
-│  ├─ hocmai-logo.png    # logo HOCMAI (250×240)
-│  └─ qr-tiktok.png      # mã QR kênh TikTok NGỌC SOFIA HSA (600×600)
 ├─ fonts/                # Be Vietnam Pro, Source Serif 4, Onest, JetBrains Mono (woff2)
 └─ README.md
 ```
